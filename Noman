@@ -1,0 +1,17 @@
+Your complete shopping website is ready! Here's what's included:
+
+**Features:**
+- 🏪 Branded header with your shop name, location & phone
+- 🔍 Live search bar to filter products instantly
+- 📂 Category filter tabs (Groceries, Dairy, Snacks, Beverages)
+- 🛒 Slide-out cart with quantity controls
+- 📦 Order form that collects customer name, phone, address & delivery time
+- 💬 **WhatsApp ordering** — sends a formatted order message directly to `9999999999`
+- ✉️ **Email ordering** — opens a pre-filled email to your inbox
+- 📱 Fully mobile-responsive
+
+**To customize:**
+1. **Add your product images** — upload to [imgbb.com](https://imgbb.com), copy the direct link, and paste it in the `img:` field of each product
+2. **Edit products** — find the `PRODUCTS` array in the `<script>` section and update names, prices, descriptions
+3. **Update contact info** — change `SHOP.phone` and `SHOP.email` at the top of the script
+4. **Go live** — host for free on [Netlify Drop](https://app.netlify.com/drop) by just dragging the file in
